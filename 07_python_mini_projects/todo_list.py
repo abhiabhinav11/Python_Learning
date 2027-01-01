@@ -1,5 +1,5 @@
 
-# Project 4: To-Do List Application
+#To-Do List Application
 
 # Store all tasks in a list
 tasks = []
